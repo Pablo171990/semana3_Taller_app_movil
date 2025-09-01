@@ -1,0 +1,39 @@
+name: Cronograma Inicial
+description: Planificación detallada del proyecto de registro de vehículos en consola.
+columns:
+  - name: Pendiente
+    cards:
+      - title: Implementación inicial
+        note: Codificación del ingreso y validación de datos en Java SE 8.
+        start_date: 2025-09-07
+        due_date: 2025-09-10
+      - title: Pruebas unitarias
+        note: Validar ingreso, resumen y manejo de errores en consola.
+        start_date: 2025-09-11
+        due_date: 2025-09-13
+      - title: Documentación
+        note: Elaborar informe, comentarios en código y README.
+        start_date: 2025-09-14
+        due_date: 2025-09-15
+      - title: Entrega final
+        note: Revisión final y carga del informe + repositorio.
+        start_date: 2025-09-16
+        due_date: 2025-09-16
+
+  - name: En progreso
+    cards:
+      - title: Diseño del programa
+        note: Definir estructura básica en Java (clases y métodos).
+        start_date: 2025-09-05
+        due_date: 2025-09-06
+
+  - name: Completado
+    cards:
+      - title: Definición de requerimientos
+        note: Levantar y documentar requerimientos funcionales y no funcionales.
+        start_date: 2025-09-01
+        due_date: 2025-09-02
+      - title: Historias de usuario
+        note: Documentar historias de usuario con criterios de aceptación.
+        start_date: 2025-09-03
+        due_date: 2025-09-04
